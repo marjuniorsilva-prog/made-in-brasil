@@ -92,7 +92,7 @@ class MainActivity : AppCompatActivity() {
                 webView.evaluateJavascript(
                     "(function(){ return (window.onAndroidBack && window.onAndroidBack()) ? '1' : '0'; })()"
                 ) { handled ->
-                    if (handled != ""1"") {
+                    if (handled != "\"1\"") {
                         val now = System.currentTimeMillis()
                         if (now - lastBackPressMs < 2000L) {
                             finish()
