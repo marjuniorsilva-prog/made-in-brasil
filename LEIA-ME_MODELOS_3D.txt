@@ -1,0 +1,20 @@
+COMO USAR MODELOS 3D REAIS (.GLB) NO MADE IN BRASIL (APK OFFLINE)
+==================================================================
+
+1. Baixe modelos humanos, carros ou motos gratuitos em formato .GLB:
+   - Personagens humanos: Ready Player Me (readyplayer.me) ou Avaturn (avaturn.me) -> exportar .glb
+   - Carros, motos e predios: Sketchfab (filtro Downloadable + CC0/CC-BY, formato glTF/GLB), Quaternius ou Kenney
+
+2. Coloque os arquivos .glb dentro desta pasta (app/src/main/assets/www/models/).
+   Exemplo: avatar_female.glb, avatar_male.glb, car_sedan.glb, moto.glb
+
+3. Abra o arquivo manifest.json nesta pasta e preencha o nome dos arquivos:
+   {
+     "avatar_female": "avatar_female.glb",
+     "avatar_male": "avatar_male.glb",
+     "car_sedan": "car_sedan.glb",
+     "moto": "moto.glb"
+   }
+
+4. Voce tambem pode testar qualquer personagem .glb na hora sem recompilar:
+   Abra o jogo -> Avatar 3D -> clique em 'Importar .GLB' e escolha o arquivo!
